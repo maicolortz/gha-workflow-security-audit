@@ -1,0 +1,35 @@
+{
+  "name": "gha-workflow-security-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and pure-JS engine for offline GitHub Actions workflow security auditing, SHA-pinning checks, SARIF 2.1.0 export, and YAML hardening.",
+  "main": "src/index.js",
+  "bin": {
+    "gha-workflow-security-audit": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "github-actions",
+    "ci-cd",
+    "security",
+    "sha-pinning",
+    "sarif",
+    "devsecops",
+    "yaml",
+    "audit",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/gha-security-auditor/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/gha-workflow-security-audit.git"
+  },
+  "dependencies": {}
+}
